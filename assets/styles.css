@@ -130,9 +130,9 @@ html[data-theme="dark"] .home-logo .logo-dark { display: block; }
 .join-content aside h3 { font-size: 19px; }
 .join-content aside ul { padding-left: 19px; }
 .join-content li { font-size: 14px; margin-bottom: 9px; }
-.join-content .kicker { color: var(--muted); font-size: 13px; margin-bottom: 6px; }
-.contact-block { padding-top: 20px; margin-top: 25px; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
-.contact-block .note { font-size: 14px; }
+.contact-block { padding: 20px 0 28px; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.contact-block .kicker { color: var(--muted); font-size: 13px; margin-bottom: 6px; }
+.contact-block .note { margin-top: 18px; }
 .content-bottom { padding-bottom: 20px; }
 .site-footer { margin-top: 37px; border-top: 1px solid var(--line); padding: 20px 0 24px; }
 .footer-affiliation { font-size: 12px; color: var(--muted); margin: 0 0 9px; }
